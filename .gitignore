@@ -1,0 +1,17 @@
+.env
+*.env
+*.env.*
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+**/__pycache__/
+**/*.pyc
+**/*.rttm
+**/*.wav
+**/*.mp3
+**/*.flac
+**/*.ogg
+**/*.h5
+models/
+services/**/models/
